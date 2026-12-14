@@ -3,6 +3,9 @@ yo everyone
 
 my name is Artjoms
 
+thm:https://tryhackme.com/p/rinnetamine
+lnkdn:https://www.linkedin.com/in/artjoms-dvils/
+
 this is my career journey 
 
 im starting as an end user it support in "Swedbank"
