@@ -1,3 +1,3 @@
 # KQL
 
-My KQL queries: Kusto Detective Agency cases, cheat sheet and detections.
+My KQL queries: KC7 write-ups and progress.
